@@ -6,6 +6,8 @@ The tutorial will explain:
 2. How to use the model to make predictions
 3. How to train a new version of the model
 
+> You can download from this repository a pre-made directory architecture with empty folders, so you don't have to go through the tedious process of manually recreating the folder organization I've set-up and the model is used to deal with. 
+
 # How to load the data
 ## Downloading the data
 The resource I've used to obtain the training and testing data was: [Earth Explorer](https://earthexplorer.usgs.gov/).
@@ -28,3 +30,20 @@ Additionally, you can select a time period for the images you request. For the t
 Now, let's choose the images to work with. I decided to train the model with images from Landsat 8-9 OLI/TIRS C2 L1 datasets. You can select those from the 'Data sets' section:
 
 ![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/62865cf7720aaad8820a68e87e25e3386900fce6/Tutorial%20images/Landsat%20selection.png)
+
+# How to use the model to make predictions
+## Data and folder set-up
+Data to be elaborated with the model needs to be downloaded in .TIF files, with dimensions of at least 5120x5120 pixels. Create a 'Test images' folder. Create 3 subfolders, to create the following organization in the directory:
+
+'Data' -> 'Test images'
+* -> 'Raw images'
+* -> 'Cropped images'
+* -> 'Patches'
+
+> Pre-made directory architecture can be download as I went and did it myself, avoiding you the work. You're welcome.
+
+Store the images in the 'Raw images' folder. These will go through preprocessing, mainly getting cropped (storing them in 'Cropped images') and dividing them in easier to handle 128x128 pixels patches (stored in the 'Patches' folder). 
+
+> !: Consider that each image gets processed by the model as 1600 _(=(120:128)^2)_ patches, so computation is effectively scaled by a large factor even though the number of images may look small.
+
+# How to train a new version of the model
