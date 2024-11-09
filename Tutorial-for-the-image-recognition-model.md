@@ -44,6 +44,20 @@ Data to be elaborated with the model needs to be downloaded in .TIF files, with 
 
 Store the images in the 'Raw images' folder. These will go through preprocessing, mainly getting cropped (storing them in 'Cropped images') and dividing them in easier to handle 128x128 pixels patches (stored in the 'Patches' folder). 
 
-> !: Consider that each image gets processed by the model as 1600 _(=(120:128)^2)_ patches, so computation is effectively scaled by a large factor even though the number of images may look small.
+> !: Consider that each image gets processed by the model as 1600 _(=(5120:128)^2)_ patches, so computation is effectively scaled by a large factor even though the number of images may look small.
+
+## Running the model
+Download the code for the model (link) and open it on MATLAB. Go to the 'Testing' section of the code and make sure it's the only part of the code running.
+
+> Have the 'Set-up introduction' part at the top of the code always running to avoid problems with folder's definitions and result's saving processes.
+
+Simply run the code. Yes, it's that simple. All results will be saved. You can find results stored in the 'Results' folder as follows:
+
+* 'Results' -> 'Predictions': predictions on the data are stored as .mat and .csv files
+* 'Results' -> 'Predictions' -> 'Visualized predictions': images in 40x40 resolution show the main class predicted patch-by-patch by the model
+* 'Results' -> 'Metrics': useful metrics to evaluate model's performance are saved as .txt files
+* 'Results' -> 'Graphs': graphs regarding model's performance are saved as .png images
+
+## Checking for results
 
 # How to train a new version of the model
