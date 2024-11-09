@@ -23,7 +23,7 @@ Now, make sure the images have low cloud coverage, by filtering them to the mini
 
 Additionally, you can select a time period for the images you request. For the training process, I only selected images from the month of September to provide consistency with the vegetation cycles. You can do this from the this menu:
 
-![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/3beb0a22bba31d32f698a053d0706d602478bafc/Tutorial%20images/Date%20selection.png)
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/b6901b2208bb5c30832dea5aef0046d754831252/Tutorial%20images/Date%20selection.png)
 
 Now, let's choose the images to work with. I decided to train the model with images from Landsat 8-9 OLI/TIRS C2 L1 datasets. You can select those from the 'Data sets' section:
 
