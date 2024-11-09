@@ -1,0 +1,3 @@
+_Welcome to the Risk-assessing-desertification-through-remote-sensing-and-machine-learning wiki!_
+
+The wiki will contain information about the **model's specifics** and more importantly, a (hopefully) exhausting **tutorial** on how to use the model. General information about the motives and objective of this project are found in the @README, this wiki is more about the practical and techinical aspects of the model.
