@@ -6,7 +6,7 @@ The tutorial will explain:
 2. How to use the model to make predictions
 3. How to train a new version of the model
 
-### How to load the data
+# How to load the data
 ## Downloading the data
 The resource I've used to obtain the training and testing data was: [Earth Explorer](https://earthexplorer.usgs.gov/).
 The website is easy to access and I suggest registering with an account to save your preferences, it helps out in the long run.
