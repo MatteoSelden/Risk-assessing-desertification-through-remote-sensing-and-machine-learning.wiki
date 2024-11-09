@@ -33,9 +33,9 @@ Now, let's choose the images to work with. I decided to train the model with ima
 
 # How to use the model to make predictions
 ## Data and folder set-up
-Data to be elaborated with the model needs to be downloaded in .TIF files, with dimensions of at least 5120x5120 pixels. Create a 'Test images' folder. Create 3 subfolders, to create the following organization in the directory:
+Data to be elaborated with the model needs to be downloaded in .TIF files, with dimensions of at least 5120x5120 pixels. Create a 'Test data' folder. Create 3 subfolders, to create the following organization in the directory:
 
-'Data' -> 'Test images'
+'Data' -> 'Test data'
 * -> 'Raw images'
 * -> 'Cropped images'
 * -> 'Patches'
