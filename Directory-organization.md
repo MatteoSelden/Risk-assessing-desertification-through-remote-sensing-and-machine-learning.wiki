@@ -10,7 +10,7 @@ For example: 'Data/Test data' will be indicated as:
 
 The strucure is hereby described:
 
-Desertification modelling (or any fun name you want to name this project)
+Desertification modelling _(or any fun name you want to name this project)_
 * 'Data'
 * * 'Training data'
 * * * 'Raw images'
