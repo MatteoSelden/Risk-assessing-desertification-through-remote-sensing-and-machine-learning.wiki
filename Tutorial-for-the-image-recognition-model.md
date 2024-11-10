@@ -6,7 +6,7 @@ The tutorial will explain:
 2. How to use the model to make predictions
 3. How to train a new version of the model
 
-> You can download from this repository a pre-made directory architecture with empty folders, so you don't have to go through the tedious process of manually recreating the folder organization I've set-up and the model is used to deal with. 
+> You can look up from the 'Directory organization' page of this wiki a pre-made directory architecture guideline, so you don't have to go through the tedious process of figuring out the folder organization I've set-up and the model is used to deal with. 
 
 # How to load the data
 ## Downloading the data
@@ -40,7 +40,7 @@ Data to be elaborated with the model needs to be downloaded in .TIF files, with 
 * -> 'Cropped images'
 * -> 'Patches'
 
-> Pre-made directory architecture can be download as I went and did it myself, avoiding you the work. You're welcome.
+> Already well thought-out directory architecture can be copied from the dedicated page in this wiki as I went and did it myself, avoiding you the work. You're welcome.
 
 Store the images in the 'Raw images' folder. These will go through preprocessing, mainly getting cropped (storing them in 'Cropped images') and dividing them in easier to handle 128x128 pixels patches (stored in the 'Patches' folder). 
 
