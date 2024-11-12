@@ -107,6 +107,11 @@ I have set-up a custom function to determine the learning rates during training,
 
 ![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/bf7fc317e5f22d3dbb3c9d55f1e2c01879eb478b/Tutorial%20images/Cosine%20annealing%20with%20warm-up%20function.png)
 
+### Cosine annealing traning parameters
+Parameters that determine the duration of traning are defined in this section. You can modify the reference learning rates the custom function works with to determine the learning rates ad-hoc for each epoch, as well as defining the total training epochs. The 'patience' parameter defined how many times the training process will tolerate a worsening in the validation loss at the end of an epoch. If the 'patience' limit is reached, training will stop prematurely, avoiding waste of computational resources.
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/bf7fc317e5f22d3dbb3c9d55f1e2c01879eb478b/Tutorial%20images/Cosine%20annealing%20parameters.png)
+
 ### Validation subset
 The validation split used in traning can be modified here. It's useful to modulate depending on the behaviour of the model and the computing power sustainable during traning.
 
