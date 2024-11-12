@@ -112,6 +112,11 @@ Parameters that determine the duration of traning are defined in this section. Y
 
 ![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/bf7fc317e5f22d3dbb3c9d55f1e2c01879eb478b/Tutorial%20images/Cosine%20annealing%20parameters.png)
 
+### Training options
+Here you can define the training options, choosing the validation dataset (and validation frequency, here for practicality it's been put to 1700 to be once per epoch with that specific set-up), the folder to save the checkpoints, the mini batch size and L2 regularization parameter. These options will be repeated for each epoch identically, as changing options are defined in a separate custom function.
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/bf7fc317e5f22d3dbb3c9d55f1e2c01879eb478b/Tutorial%20images/Training%20options.png)
+
 ### Validation subset
 The validation split used in traning can be modified here. It's useful to modulate depending on the behaviour of the model and the computing power sustainable during traning.
 
