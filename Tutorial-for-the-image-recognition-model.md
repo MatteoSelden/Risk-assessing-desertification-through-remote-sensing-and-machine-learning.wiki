@@ -51,7 +51,13 @@ Download the code for the model (link) and open it on MATLAB. Go to the 'Testing
 
 > Have the 'Set-up introduction' part at the top of the code always running to avoid problems with folder's definitions and result's saving processes.
 
-Simply run the code. Yes, it's that simple. All results will be saved.
+Select the model you want to use to make predictions and pick a nice name for it in the following lines of code:
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/df714b5fe45f60baffa443440f47ac10e8f1fa0e/Tutorial%20images/Model%20selection.png)
+
+> During development of this code, I have trained many models and I have uploaded the best one I could achieve. You can download the model from the repository (currently it's: model_BRG±5%_SAT±5%.mat).
+
+Simply run the code. Yes, it's that simple. All results will be saved automatically for easy handling.
 
 ## Checking for results
 You can find results stored in the 'Results' folder as follows:
