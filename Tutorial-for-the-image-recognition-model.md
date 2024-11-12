@@ -95,3 +95,8 @@ I'll go through the main parameters you can tweak when training the model yourse
 Here you can change the Convolutional Neural Network's (CNN) layer architecture, adjusting it or varying the parameters (like the droput rate). Just be sure you always feed in input the [128 128 3] array as it holds the 128x128 pixels of the patches it trains on (unless you match such changes in the pre-processing procedure), each having 3 values characterizing it (RGB spectrum).
 
 ![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/bf7fc317e5f22d3dbb3c9d55f1e2c01879eb478b/Tutorial%20images/Layer%20architecture.png)
+
+### Cosine annealing with warm-up function
+I have set-up a custom function to determine the learning rates during training, implementing an initial warm-up sections (to provide a slow start that really helps with convergence) and a cosine annealing based main training period (that aids the model when it gets stuck in local minima). There isn't much to change over here, but more fundamentally, consider this as your free space to try out different ways to play with the learning rates during training.
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/bf7fc317e5f22d3dbb3c9d55f1e2c01879eb478b/Tutorial%20images/Cosine%20annealing%20with%20warm-up%20function.png)
