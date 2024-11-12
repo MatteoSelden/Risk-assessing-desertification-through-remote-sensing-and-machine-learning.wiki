@@ -89,3 +89,9 @@ You can find results stored in the 'Results' folder as follows:
 * 'Results' -> 'Graphs': graphs regarding model's performance are saved as .png images
 
 # How to train a new version of the model
+I'll go through the main parameters you can tweak when training the model yourself, hopefully without forgetting any. The set-up uploaded is the one I used to squeeze the best results I could obtain myself, but I encourage playing around with the values and architecture to find your own best solutions.
+
+### Model architecture
+Here you can change the Convolutional Neural Network's (CNN) layer architecture, adjusting it or varying the parameters (like the droput rate). Just be sure you always feed in input the [128 128 3] array as it holds the 128x128 pixels of the patches it trains on (unless you match such changes in the pre-processing procedure), each having 3 values characterizing it (RGB spectrum).
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/bf7fc317e5f22d3dbb3c9d55f1e2c01879eb478b/Tutorial%20images/Layer%20architecture.png)
