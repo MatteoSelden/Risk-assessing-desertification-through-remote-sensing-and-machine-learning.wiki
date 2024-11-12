@@ -31,6 +31,25 @@ Now, let's choose the images to work with. I decided to train the model with ima
 
 ![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/62865cf7720aaad8820a68e87e25e3386900fce6/Tutorial%20images/Landsat%20selection.png)
 
+You can now go to the 'Results' section and visualize all the images that match your requests. I will leave it to you to discover all the useful tools provided by the platform, rather focusing on the essentials.
+
+There are two ways to downloaded the data desired:
+- **Manual download:**
+
+Click on the 'Download Options' icon under the specific image you want to download. This will open a menu will all possible data you can download regarding such image. I have downloaded the images as Full Resolution Browse (Reflective Color) GeoTIFF (14.00 MiB) files, since it provided good balance between good resolution and storage usage.
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/acd08ab0ccd35bc6a585d1147f2995c045ad2ba1/Tutorial%20images/Download%20selection.png)
+
+- **Bulk order:**
+
+You can request a bulk order containing all files that match your requests. You can view selected files by clicking on the 'View Item Basket' button. You can request the download by clicking on 'Submit Standing Request' and following from there the platform's guidelines.
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/c6d65a8b490de4fdb84f2197fa7ecf7cf76d3212/Tutorial%20images/Bulk%20download%20buttons.png)
+
+Items you have selected for a bulk download will appear highlighted as shown here under. By clicking on the 'Add to Bulk Download' icon you can manually select/deselect images yourself.
+
+![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/acd08ab0ccd35bc6a585d1147f2995c045ad2ba1/Tutorial%20images/Bulk%20download%20selection.png)
+
 # How to use the model to make predictions
 ## Data and folder set-up
 Data to be elaborated with the model needs to be downloaded in .TIF files, with dimensions of at least 5120x5120 pixels. Create a 'Test data' folder. Create 3 subfolders, to create the following organization in the directory:
