@@ -9,7 +9,7 @@ The tutorial will explain:
 > You can look up from the 'Directory organization' page of this wiki a pre-made directory architecture guideline, so you don't have to go through the tedious process of figuring out the folder organization I've set-up and the model is used to deal with. 
 
 # How to load the data
-## Downloading the data
+## Selecting the data
 The resource I've used to obtain the training and testing data was: [Earth Explorer](https://earthexplorer.usgs.gov/).
 The website is easy to access and I suggest registering with an account to save your preferences, it helps out in the long run.
 
@@ -30,6 +30,8 @@ Additionally, you can select a time period for the images you request. For the t
 Now, let's choose the images to work with. I decided to train the model with images from Landsat 8-9 OLI/TIRS C2 L1 datasets. You can select those from the 'Data sets' section:
 
 ![](https://github.com/MatteoSelden/Risk-assessing-desertification-through-remote-sensing-and-machine-learning/blob/62865cf7720aaad8820a68e87e25e3386900fce6/Tutorial%20images/Landsat%20selection.png)
+
+## Downloading the data
 
 You can now go to the 'Results' section and visualize all the images that match your requests. I will leave it to you to discover all the useful tools provided by the platform, rather focusing on the essentials.
 
