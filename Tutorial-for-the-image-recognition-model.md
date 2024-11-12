@@ -92,7 +92,7 @@ You can find results stored in the 'Results' folder as follows:
 ## Training the model
 Simply run the 'Cosine annealing training' section and hope your computer can hold steady without exploding during the heavy training process. Checkpoints will be saved alongside the final model in the 'Models' folder, so even if traning fails midway or the model overfits/worsens, you can still track back to intermediate versions. Data about the traning process are also stored in the 'Training' sub-folder found in the 'Results' folder.
 
-> The model process a lot of information, especially during launch and validation iterations. Take that into account when launching a training session and calibrate your traning attempts by first trying with a small test. Or don't (and hope your computer doesn't die on the spot!).
+> !: The model process a lot of information, especially during launch and validation iterations. Take that into account when launching a training session and calibrate your traning attempts by first trying with a small test. Or don't (and hope your computer doesn't die on the spot!).
 
 ## Model parameters and architecture
 I'll go through the main parameters you can tweak when training the model yourself, hopefully without forgetting any. The set-up uploaded is the one I used to squeeze the best results I could obtain myself, but I encourage playing around with the values and architecture to find your own best solutions.
